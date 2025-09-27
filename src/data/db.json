@@ -1,0 +1,78 @@
+{
+  "bookmarks": [
+    {
+      "id": "1",
+      "title": "Webpage: www.baidu.com",
+      "type": "webpage",
+      "url": "https://www.baidu.com",
+      "timestamp": "2023-01-01T00:00:00.000Z",
+      "isStarred": false,
+      "category": "LocalNotes",
+      "description": "",
+      "coverImage": "",
+      "tags": []
+    },
+    {
+      "id": "2",
+      "title": "Webpage: www.yanshi.com",
+      "type": "webpage",
+      "url": "https://www.yanshi.com",
+      "timestamp": "2023-01-01T01:00:00.000Z",
+      "isStarred": false,
+      "category": "LocalNotes",
+      "description": "",
+      "coverImage": "",
+      "tags": []
+    },
+    {
+      "id": "3",
+      "title": "测试图片11111.png",
+      "type": "image",
+      "imagePath": "/test-image-1.png",
+      "timestamp": "2023-01-01T02:00:00.000Z",
+      "isStarred": false,
+      "category": "LocalNotes",
+      "description": "",
+      "coverImage": "",
+      "tags": []
+    },
+    {
+      "id": "4",
+      "title": "演示本地收藏功能及沙盒功能",
+      "type": "note",
+      "content": "这是一条测试笔记内容，演示本地收藏功能",
+      "timestamp": "2023-01-01T03:00:00.000Z",
+      "isStarred": false,
+      "category": "LocalNotes",
+      "description": "",
+      "coverImage": "",
+      "tags": []
+    },
+    {
+      "id": "5",
+      "title": "测试本地收藏功能及同步处理",
+      "type": "note",
+      "content": "这是另一条测试笔记内容，用于测试本地收藏功能",
+      "timestamp": "2023-01-01T04:00:00.000Z",
+      "isStarred": false,
+      "category": "LocalNotes",
+      "description": "",
+      "coverImage": "",
+      "tags": []
+    }
+  ],
+  "collections": [
+    { "name": "LocalNotes", "count": 5 },
+    { "name": "122收藏夹", "count": 0 }
+  ],
+  "tags": [],
+  "users": [
+    {
+      "id": "1",
+      "username": "demo",
+      "email": "demo@example.com",
+      "createdAt": "2023-01-01T00:00:00.000Z",
+      "isActive": true
+    }
+  ]
+}
